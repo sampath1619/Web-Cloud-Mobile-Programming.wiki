@@ -53,9 +53,9 @@ Iphone and Galaxy S5
 
 ![Iphone8_S5](https://github.com/sampath1619/Web-Cloud-Mobile-Programming/blob/master/Documentation/Lab1/Iphone%208_S5.JPG)
 
-In Ipad:
-
-![Ipad](https://github.com/sampath1619/Web-Cloud-Mobile-Programming/blob/master/Documentation/Lab1/Ipad.JPG)
+<p align="center">
+  <img src="https://github.com/sampath1619/Web-Cloud-Mobile-Programming/blob/master/Documentation/Lab1/Ipad.JPG">
+</p>
 
 ## 3. Technologies and Languages used:
 * HTML
@@ -67,7 +67,6 @@ In Ipad:
 ## 4. References
 * Bootstrap: https://www.w3schools.com/bootstrap/default.asp
 * jQuery: https://www.w3schools.com/jquery/default.asp
-
 
 
 
