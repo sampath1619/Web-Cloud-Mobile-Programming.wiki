@@ -28,5 +28,18 @@ Created an Android application which has Manual and Social Login with in the app
 
 ![](https://github.com/sampath1619/Web-Cloud-Mobile-Programming/blob/master/Documentation/Mobile-Assignment-1/Dev_fb.JPG)
 
+7) Once, the user has been authenticated, he is redirected to Index page. The index page has UMKC information and Contact Us button.
+
+![](https://github.com/sampath1619/Web-Cloud-Mobile-Programming/blob/master/Documentation/Mobile-Assignment-1/Index.JPG)
+
+8) If the user clicks on Contact Us, the user redirects to contact us page and from the page he can again redirect to home page by clicking on Home button.
+
+![](https://github.com/sampath1619/Web-Cloud-Mobile-Programming/blob/master/Documentation/Mobile-Assignment-1/contact.JPG)
+
+### REFERENCES
+* https://developers.facebook.com
+* https://www.studytutorial.in/android-facebook-integration-and-login-tutorial
+* https://www.youtube.com/watch?v=ezpOmH50Xdg
+* http://web.cse.ohio-state.edu/~xuan.3/courses/5432/AndroidProgramming.ppt
 
 
