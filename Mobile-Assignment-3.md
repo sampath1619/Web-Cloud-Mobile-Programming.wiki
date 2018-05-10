@@ -3,12 +3,13 @@ Name: Sampath Gattu <br />                                                      
 
 ***
 
-To Develop a mobile application using below features:
-a) Speech to text
-b) Text to speech
-c) SQLite
+To Develop a mobile application using below features: <br />
+* Speech to text
+* Text to speech
+* SQLite
 
 Screenshots of the application:
+
 ![](https://github.com/sampath1619/Web-Cloud-Mobile-Programming/blob/master/Mobile%20Lab3/Documentation/1.jpg)
 
 The application has SpeechToText feature is integrated – When the user clicks on RECORD button, he/she can say their definition for the abbreviation and the definition is saved in SQLite. 
